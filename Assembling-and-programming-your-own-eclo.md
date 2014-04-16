@@ -1,6 +1,3 @@
-<span style="font-family: 'aruallight';">eclo</span> Tutorial
-=============
-
 NB: this tutorial is a work in progress.
 Some pieces are still TBC, and some of the external links are not definitive.
 
