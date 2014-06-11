@@ -1,3 +1,4 @@
+_**This article as been written by [Benjamin Cabé](https://github.com/kartben).**_
 
 [openHAB](https://code.google.com/p/openhab/) is a Java/OSGi-based open-source project that aims at providing a universal integration platform for all things around home automation.
 
