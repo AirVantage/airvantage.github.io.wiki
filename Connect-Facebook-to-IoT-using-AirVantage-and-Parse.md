@@ -1,12 +1,3 @@
----
-layout: post
-category: blog
-title: Connect Facebook to IoT using AirVantage and Parse
-author: dsciamma
-comments: true
-date:  2014-01-09 10:21:37 +0200
----
-
 In this article, we'll explain how __easy it is to connect Facebook users to Internet of Things (IoT) using AirVantage and Parse__.
 
 Connect your objects to AirVantage
