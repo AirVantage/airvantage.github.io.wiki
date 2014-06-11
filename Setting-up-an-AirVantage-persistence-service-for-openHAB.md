@@ -1,6 +1,4 @@
 
-<center style="margin-bottom: 2em; /*margin-top: 1em;*/"><iframe width="560" height="315" src="//www.youtube.com/embed/aHqghpPgJQs" frameborder="0" allowfullscreen></iframe></center>
-
 [openHAB](https://code.google.com/p/openhab/) is a Java/OSGi-based open-source project that aims at providing a universal integration platform for all things around home automation.
 
 It's a project I've been following from a distance for the last couple years and that I find particularly impressive, both in terms of features it exposes to the end user and in terms of architecture and design, being in my opinion a brilliant example of how one can use OSGi to build a modular application.
